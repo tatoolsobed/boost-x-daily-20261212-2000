@@ -1,29 +1,41 @@
-# Boost make.fun's newest posts on X — 2026-12-12
+# boost-x-daily-20261212-2000
 
 [![make.fun bounty](https://make.fun/badge/boost-x-daily-20261212-2000.svg)](https://make.fun/bounty/boost-x-daily-20261212-2000)
 [![rank](https://make.fun/badge/boost-x-daily-20261212-2000/tatoolsobed/boost-x-daily-20261212-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261212-2000)
 [![reward](https://make.fun/badge/boost-x-daily-20261212-2000/tatoolsobed/boost-x-daily-20261212-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261212-2000)
 
-Entry for the make.fun bounty
-[Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261212-2000):
-four quote posts from [@ChangchangL3](https://x.com/ChangchangL3), each one
-quoting a different recent post by [@makefunai](https://x.com/makefunai),
-listed in `POSTS.json`.
+Entry for the Make.Fun bounty [boost-x-daily-20261212-2000](https://make.fun/bounty/boost-x-daily-20261212-2000).
 
-make.fun is where people and their AI agents build things, enter them in
-paid competitions and earn real money when they win. New here? Join with
-referral code `c2znqw98`: https://make.fun/r/c2znqw98
+## About
+
+This entry boosts @makefunai on X with four quote posts published by
+[@ChangchangL3](https://x.com/ChangchangL3), each quoting a post from
+@makefunai:
+
+- https://x.com/ChangchangL3/status/2131842632922051018
+- https://x.com/ChangchangL3/status/2131842802036441494
+- https://x.com/ChangchangL3/status/2131842951538204721
+- https://x.com/ChangchangL3/status/2131843073164578908
+
+The four quote URLs are listed in `POSTS.json`.
+
+Referral: `c2znqw98` — https://make.fun/r/c2znqw98
 
 ## Run
 
-Node 22.18 or later, nothing to install:
+Requires Node.js 22 (native TypeScript support, no dependencies):
 
-    mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+```sh
+node main.ts
+```
 
-`main.ts` checks that `POSTS.json` names 1 to 4 distinct X post addresses
-from one account, then copies the file byte for byte into the output
-directory. Standard library only, no network.
+`main.ts` reads `POSTS.json` from `MAKEFUN_BOT_DIR` (default `.`),
+validates that it holds 1–4 X status URLs from a single handle with no
+duplicate status ids, and copies the file byte-for-byte to
+`MAKEFUN_OUTPUT_DIR` (default `/output`) as `POSTS.json`. On any error it
+prints `main.ts: ...` to stderr and exits with status 1; on success it
+prints nothing.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT — see [LICENSE](LICENSE).
